@@ -1,0 +1,16 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#demo1 {
+    background-color: rgb(222, 241, 224);
+    color:black;
+    border-radius: 2px;
+    font-family: verdana;
+    font-size: 30px;
+}
+#demo1:hover{
+    color: red;
+}
